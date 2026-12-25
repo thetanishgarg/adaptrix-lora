@@ -1,6 +1,6 @@
 # Adaptrix: Middle-Layer LoRA Injection System
 
-Adaptrix is a revolutionary AI system that enhances small language models (3B-13B parameters) by dynamically injecting specialized LoRA adapters into middle transformer layers rather than just the output layer. This creates a composable intelligence system where different reasoning capabilities can be loaded on-demand.
+Adaptrix is a system that enhances small language models (3B-13B parameters) by dynamically injecting specialized LoRA adapters into middle transformer layers rather than just the output layer. This creates a composable intelligence system where different reasoning capabilities can be loaded on-demand.
 
 ## 🚀 Key Features
 
@@ -18,8 +18,8 @@ Traditional LoRA adapters only modify the final layers of a model. Adaptrix inje
 
 ```bash
 # Clone the repository
-git clone https://github.com/adaptrix/adaptrix.git
-cd adaptrix
+git clone https://github.com/thetanishgarg/adaptrix-lora.git
+cd adaptrix-lora
 
 # Install dependencies
 pip install -r requirements.txt

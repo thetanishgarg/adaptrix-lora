@@ -18,7 +18,7 @@ export function CLISection() {
   const [copied, setCopied] = useState(false);
 
   const installCommand =
-    "curl -sSL https://raw.githubusercontent.com/adaptrix/adaptrix/main/install_adaptrix_cli.sh | bash";
+    "curl -sSL https://github.com/tnshgarg/adaptrix_v2/blob/main/install_adaptrix_cli.sh | bash";
 
   const copyToClipboard = () => {
     navigator.clipboard.writeText(installCommand);
